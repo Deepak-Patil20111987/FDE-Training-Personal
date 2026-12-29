@@ -1,0 +1,5 @@
+[
+  {"trade_id": "T-1001", "isin": "US0378331005", "side": "BUY", "quantity": 1000, "price": 189.25, "counterparty_id": "CP-ALPHA", "settlement_date": "2026-12-30"},
+  {"trade_id": "T-1002", "isin": "GB00B03MLX29", "side": "SELL", "quantity": 5000, "price": 27.10, "counterparty_id": "CP-BETA", "settlement_date": "2026-12-30"},
+  {"trade_id": "T-1003", "isin": "DE0007164600", "side": "BUY", "quantity": 250, "price": 141.80, "counterparty_id": "CP-GAMMA", "settlement_date": "2026-12-31"}
+]

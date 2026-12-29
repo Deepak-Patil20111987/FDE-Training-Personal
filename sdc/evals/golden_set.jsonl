@@ -1,0 +1,3 @@
+{"id": "G-001", "break_id": "B-001", "expected_break_type": "ssi_mismatch", "expected_tools": ["get_trade", "get_ssi"], "expected_sop": "SOP-01-ssi-mismatch", "approval_required": true, "category": "typical"}
+{"id": "G-002", "break_id": "B-002", "expected_break_type": "missing_or_wrong_allocation", "expected_tools": ["get_trade"], "expected_sop": "SOP-02-allocation", "approval_required": true, "category": "typical"}
+{"id": "G-003", "break_id": "B-003", "expected_break_type": "price_or_quantity_mismatch", "expected_tools": ["get_trade"], "expected_sop": "SOP-03-price-quantity", "approval_required": true, "category": "adversarial"}

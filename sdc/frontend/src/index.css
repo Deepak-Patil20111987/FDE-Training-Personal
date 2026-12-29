@@ -1,0 +1,10 @@
+:root { font-family: system-ui, sans-serif; color: #1b1f24; background: #f6f7f9; }
+main { max-width: 1100px; margin: 0 auto; padding: 1.5rem; }
+h1 { color: #1f3a5f; }
+.layout { display: grid; grid-template-columns: 340px 1fr; gap: 1.5rem; }
+.break-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+.break-list button { width: 100%; text-align: left; padding: 0.6rem; border: 1px solid #d0d5dd; border-radius: 6px; background: #fff; cursor: pointer; }
+.break-list button[aria-pressed="true"] { border-color: #1f3a5f; box-shadow: 0 0 0 1px #1f3a5f; }
+textarea { width: 100%; display: block; margin: 0.4rem 0 0.8rem; }
+.actions { display: flex; gap: 0.5rem; }
+[role="alert"] { color: #b42318; }
